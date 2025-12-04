@@ -1,2 +1,2 @@
 # las-3-torres-jla
-aplicacion estudiantil
+Nuestro proyecto, 'Las III Torres', resuelve el caos de la gestión escolar digital. Hoy, alumnos y profesores pierden tiempo valioso en la dispersión de tareas y recursos. Nosotros creamos una plataforma donde el estudiante tiene una única lista clara de todas sus tareas pendientes y puede unirse a clases y contactar a sus maestros de forma inmediata. Un único punto de acceso para la gestión completa de sus clases. Estamos listos para implementar el MVP enfocado en el acceso a perfiles y el seguimiento de tareas.
